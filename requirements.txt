@@ -1,0 +1,9 @@
+flet==0.28.3
+flet-desktop==0.28.3
+mouse==0.7.1
+keyboard==0.13.5
+wmi==1.5.1
+pywin32>=306
+pystray==0.19.5
+Pillow>=10.4.0
+pyinstaller>=6.11.0
